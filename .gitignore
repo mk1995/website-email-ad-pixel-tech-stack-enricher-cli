@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+cleaned_safe_leads.csv
+full_verification_report.csv
